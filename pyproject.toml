@@ -1,0 +1,12 @@
+[project]
+name = "a-coding-guide-to-design-an-agentic-ai-system-using-a-control-plane-architecture-for-safe-modular-and-scalable-tool-driven-reasoning-workflows"
+version = "0.1.0"
+description = "following https://www.marktechpost.com/2025/11/28/a-coding-guide-to-design-an-agentic-ai-system-using-a-control-plane-architecture-for-safe-modular-and-scalable-tool-driven-reasoning-workflows"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain-nvidia-ai-endpoints>=1.0.0",
+    "numpy>=2.3.5",
+    "python-dotenv>=1.2.1",
+    "scikit-learn>=1.8.0",
+]
